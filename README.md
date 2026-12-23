@@ -1,41 +1,82 @@
-## Hi there 👋
+# Hi, I'm Thapelo Segwe 👋
 
-<!--
-**Thapelosegwe11/Thapelosegwe11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**QA Automation Engineer | Test Automation Bootcamp Graduate | Continuous Learner**
 
-Here are some ideas to get you started:
+I build reliable test automation for web applications and APIs, with a strong focus on maintainable frameworks, clear reporting, and quality engineering practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...# Hi, I'm Thapelo Segwe 👋
+I recently completed the **NDOSI Test Automation Bootcamp**, finishing with web and API automation assessments that showcase end-to-end testing skills.
 
-## About Me
-I'm a QA Automation Engineer in training at WeThinkCode_ and NDOSI Test Automation, passionate about building reliable software through automated testing.
+## 🚀 What I Work With
 
-## 🛠️ Tech Stack
-- **Languages:** Java, C#, Python
-- **GUI Testing:** Selenium WebDriver, Gauge
-- **API Testing:** RestSharp, Swagger/OpenAPI
-- **Frameworks:** NUnit, FluentAssertions
-- **Tools:** Docker, Git, VS Code
+| Area | Technologies |
+|---|---|
+| Languages | C#, Java, Python, JavaScript |
+| Web Automation | Selenium, Playwright, Gauge, Cucumber |
+| API Automation | REST Assured, RestSharp, Swagger/OpenAPI |
+| Test Frameworks | NUnit, TestNG, JUnit-style assertions |
+| Reporting | Allure Reports |
+| Data & Build | MySQL, Maven, JSON |
+| DevOps & Tools | Git, GitHub Actions, Docker, VS Code |
 
-## 🚀 Projects
+## 🌟 Featured Projects
 
-### GUI Test Automation — nopCommerce
-Automated browser tests for an online store using Selenium WebDriver and Gauge.
-- Page Object Pattern
-- Data-driven testing
-- Docker for running the system under test
+### [Final Assessment — API](https://github.com/Thapelosegwe11/FinalAssessment-API)
+A Java 21 API automation suite using REST Assured and TestNG.
 
-🔗 [Exercise 1](https://github.com/Thapelosegwe11/qa-ex-gui-testing-1) | [Exercise 2](https://github.com/Thapelosegwe11/qa-ex-gui-testing-2)
+- End-to-end user registration, approval, login, and role-update flows
+- MySQL-backed test data
+- Java Faker payload generation
+- Hamcrest assertions
+- Allure reporting
+- GitHub Actions and scheduled test execution
 
-### API Test Automation — Swagger Petstore
-Automated REST API tests using RestSharp and NUnit.
-- GET, POST, PUT, DELETE endpoint testing
-- Docker for running the API locally
+### [Final Assessment — Web](https://github.com/Thapelosegwe11/FinalAssessment-Web)
+My final web automation assessment from the NDOSI Test Automation Bootcamp.
 
-## 📫 Contact
-- LinkedIn: your-linkedin-url
-- Email: segwe.bz@gmail.com
+- Browser-based test automation
+- Automated end-to-end quality checks
+- Practical implementation of web testing principles
 
+### [CURA Playwright Automation](https://github.com/Thapelosegwe11/playwright-cura)
+A Playwright implementation for automating the CURA Healthcare web application.
+
+- Modern web automation with Playwright
+- Structured test scenarios
+- Reusable automation patterns
+
+### [CURA Healthcare Automation](https://github.com/Thapelosegwe11/Cura-HealthCare-Automation-)
+A Selenium-based automation project for a healthcare web application.
+
+- Browser automation
+- Login and appointment workflows
+- Maintainable test design
+
+### [REST Assured Assessment](https://github.com/Thapelosegwe11/RestAssured_Assessment)
+A Java API testing assessment built with REST Assured.
+
+- REST API request and response validation
+- Structured test execution
+- API test assertions
+
+## 🧪 More Automation Work
+
+- [Selenium Java Framework](https://github.com/Thapelosegwe11/Sellenium-Java-Framework)
+- [Playwright Framework](https://github.com/Thapelosegwe11/playwrightFramework)
+- [Swagger Petstore — RestSharp](https://github.com/Thapelosegwe11/pet-store-2)
+- [Swagger Petstore — OpenAPI Client](https://github.com/Thapelosegwe11/pet-store-3)
+- [nopCommerce GUI Automation](https://github.com/Thapelosegwe11/qa-ex-gui-testing-1)
+- [Cucumber Automation](https://github.com/Thapelosegwe11/Cucumber)
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Thapelosegwe11&show_icons=true&theme=tokyonight&hide_border=true" alt="Thapelo's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thapelosegwe11&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</p>
+
+## 📫 Connect With Me
+
+- 💼 [GitHub](https://github.com/Thapelosegwe11)
+- ✉️ [segwe.bz@gmail.com](mailto:segwe.bz@gmail.com)
+
+> **Open to:** Junior QA Automation Engineer opportunities, testing projects, and collaboration with teams that value software quality.
